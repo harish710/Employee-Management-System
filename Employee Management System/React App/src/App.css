@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  background-color: #eff6ff;
+  color: #0f172a;
+}
+
+h2 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  font-size: 24px;
+  font-weight: 700;
+  color: #1e3a8a;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 14px 24px;
+  border-bottom: 3px solid #facc15;
+}
+
+.navbar-brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.navbar-links {
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-links a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.navbar-links a.active,
+.navbar-links a:hover {
+  color: #fde047;
+  text-decoration: underline;
+}
+
+.container {
+  max-width: 1040px;
+  margin: 28px auto;
+  padding: 22px;
+  background-color: #ffffff;
+  color: #0f172a;
+  border: 1px solid #bfdbfe;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(29, 78, 216, 0.08);
+}
+
+.form-container {
+  max-width: 520px;
+}
+
+.alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 11px 14px;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.alert-success {
+  background-color: #fef9c3;
+  color: #713f12;
+  border: 1px solid #facc15;
+}
+
+.alert-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #f87171;
+}
+
+.alert-close {
+  background: none;
+  border: none;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  color: inherit;
+}
+
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.search-bar input,
+.employee-form input {
+  padding: 9px 12px;
+  border: 1px solid #93c5fd;
+  border-radius: 6px;
+  font-size: 14px;
+  color: #0f172a;
+  background-color: #ffffff;
+}
+
+.search-bar input:focus,
+.employee-form input:focus {
+  outline: none;
+  border-color: #1d4ed8;
+  background-color: #fefce8;
+}
+
+.search-bar input {
+  flex: 1;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+  background-color: #ffffff;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border-bottom: 1px solid #dbeafe;
+  text-align: left;
+  color: #0f172a;
+}
+
+th {
+  background-color: #dbeafe;
+  color: #1e3a8a;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #fefce8;
+}
+
+tbody tr:hover {
+  background-color: #eff6ff;
+}
+
+.empty-row {
+  text-align: center;
+  color: #991b1b;
+  background-color: #fff1f2;
+  font-size: 14px;
+  padding: 20px;
+}
+
+.inline-edit,
+.action-buttons,
+.form-actions {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.employee-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.employee-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #1e3a8a;
+}
+
+.btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 12.5px;
+}
+
+.btn-primary {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+
+.btn-primary:hover {
+  background-color: #1d4ed8;
+}
+
+.btn-secondary {
+  background-color: #ffffff;
+  color: #1e3a8a;
+  border: 1px solid #93c5fd;
+}
+
+.btn-secondary:hover {
+  background-color: #eff6ff;
+}
+
+.btn-success {
+  background-color: #facc15;
+  color: #0f172a;
+}
+
+.btn-success:hover {
+  background-color: #eab308;
+}
+
+.btn-warning {
+  background-color: #fde047;
+  color: #0f172a;
+  border: 1px solid #eab308;
+}
+
+.btn-warning:hover {
+  background-color: #facc15;
+}
+
+.btn-danger {
+  background-color: #dc2626;
+  color: #ffffff;
+}
+
+.btn-danger:hover {
+  background-color: #b91c1c;
+}
